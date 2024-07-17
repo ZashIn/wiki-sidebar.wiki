@@ -1,1 +1,5 @@
-test
+- [[./page.md]]
+- [[./page - sub.md]]
+- [[./subfolder/subfolder2/sub2.md]]
+- [[./subfolder/sub.md]]
+- [[./test.md]]
